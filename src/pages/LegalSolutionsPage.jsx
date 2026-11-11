@@ -78,7 +78,8 @@ function LegalSolutionsPage() {
             title: 'ASESORÍA EN DUBAI',
             detail: 'Asesoramos a personas y familias en materias de inmigración e inversión en real estate, negocios y creación de filiales de negocios de Chile en Dubai.',
             link: '/asesoria-en-dubai'
-        },        
+        },
+        /*    
         {
             id: 9,
             img: AsesoriaItalia,
@@ -86,13 +87,15 @@ function LegalSolutionsPage() {
             detail: 'Asesoramos a empresas y personas en temas legales y comerciales, negociaciones, contratos, temas fiscales y contables.',
             link: '/asesoria-en-italia'
         },
+        */
         {
-            id: 10,
+            id: 9,
             img: DatosPersonales,
             title: 'COMPLIANCE POR CUMPLIMIENTO LEY PROTECCIÓN DE DATOS PERSONALES',
             detail: 'Asesoramos a Empresas en Evaluar, Diseñar, Implementar y por ende realicen Cumplimiento en su organización empresarial respecto de la Ley de Protección de datos personales.',
             link: '/compliance-ley-proteccion-de-datos-personales'
         },
+        /*
         {
             id: 11,
             img: AsuntosLegalesChileItalia,
@@ -100,6 +103,7 @@ function LegalSolutionsPage() {
             detail: 'Asesoramos a personas y familias en materias de inmigración, inversión, negocios, herencias, sucesiones y testamentos entre Chile e Italia.',
             link: '/asuntos-legales-entre-chile-italia'
         },
+        */
     ];
 
     const servicesItems = servicesList.map(servicesItem => 

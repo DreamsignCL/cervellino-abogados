@@ -4,6 +4,7 @@ import ComercioInternacional from '../assets/img/comercio-internacional.jpg';
 import PlanificacionHereditaria from '../assets/img/planificacion-hereditaria.jpg';
 import DerechoMinero from '../assets/img/derecho-minero.jpg';
 import CopropiedadInmobiliaria from '../assets/img/copropiedad-inmobiliaria.jpg';
+import AsesoriaItalia from '../assets/img/bandera-italiana.jpg';
 
 function PracticeAreaPage() {
     const servicesList = [
@@ -41,6 +42,13 @@ function PracticeAreaPage() {
             title: 'ASESORÍA DERECHO MINERO',
             detail: 'Asesoramos a nuestros clientes en materias relativas a la constitución, adquisición, regularización, protección y ejercicio de derechos mineros.',
             link: '/asesoria-derecho-minero'
+        },
+        {
+            id: 6,
+            img: AsesoriaItalia,
+            title: 'CIUDADANÍA ITALIANA',
+            detail: 'Asesoramos a empresas y personas en temas legales y comerciales, negociaciones, contratos, temas fiscales y contables.',
+            link: '/ciudadania-italiana'
         },
     ];
 

@@ -275,11 +275,11 @@ const pages = {
     schemaType: 'Service' 
   },
 
-  '/asesoria-en-italia': { 
-    title: 'Asesoría legal en Italia | Cervellino & Asociados Abogados', 
+  '/ciudadania-italiana': { 
+    title: 'Ciudadanía Italiana & Asesoría legal en Italia | Cervellino & Asociados Abogados', 
     description: 'Estudio jurídico especializado en asesoría legal entre Chile e Italia. Expertos en ciudadanía e inmigración, compraventa de inmuebles, herencias, divorcios, litigios y asesoría corporativa a través de nuestra red de abogados en Italia.', 
     keywords: 'Abogado en Chile e Italia para trámites legales, Asesoría Trámites Legales en Italia, Ciudadania Italiana', 
-    path: '/asesoria-en-italia', 
+    path: '/ciudadania-italiana', 
     schemaType: 'Service',
     faqs: [
     {

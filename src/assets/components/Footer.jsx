@@ -1,5 +1,5 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faWhatsapp, faLinkedin } from '@fortawesome/free-brands-svg-icons';
+import { faWhatsapp, faLinkedin, faInstagram } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import logo from '../img/logo.png';
 //import CCIC from '../img/camara-comercio-italiana.png';
@@ -19,9 +19,9 @@ function Footer(){
                             <p>
                                 Badajoz N°130 Oficina N°703, Piso 7,<br/>
                                 Las Condes - Santiago - Chile<br/>
-                                Mesa Central <a href="tel:+56029668980" title="Contáctanos a nuestra mesa central">+56 029668980</a>
+                                Mesa Central <a href="tel:+56029668980" title="Contáctanos a nuestra mesa central">+56 229668980</a>
                             </p>
-                            <a href="https://wa.me/56999995314" title="Contáctanos a nuestra WhatsApp" target="_blank">
+                            <a href="https://wa.me/56229668980 " title="Contáctanos a nuestra WhatsApp" target="_blank">
                                 <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
                                 <span>+569 99995314</span>
                             </a>
@@ -37,6 +37,11 @@ function Footer(){
                                 <li>
                                     <a href="https://www.linkedin.com/in/giorgiocervellino/" title="Visita nuestro perfil de Linkedin" target="_blank">
                                         <FontAwesomeIcon icon={ faLinkedin } aria-hidden="true" />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/cervellinoasociados_abogados" title="Visita nuestro perfil de Instagram" target="_blank" rel="noopener noreferrer">
+                                        <FontAwesomeIcon icon={ faInstagram } aria-hidden="true" />
                                     </a>
                                 </li>
                                 <li>

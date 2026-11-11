@@ -1,14 +1,24 @@
+import { useLocation } from 'react-router-dom';
 import Header from './assets/components/Header';
+import HeaderAdvisoryInItaly from './assets/components/HeaderAdvisoryInItaly';
 import RoutesMap from "./RoutesMap";
 import Footer from './assets/components/Footer';
+import FooterAdvisoryInItaly from './assets/components/FooterAdvisoryInItaly';
 import WhatsAppFloatButton from './assets/components/WhatsAppFloatButton';
 
 function App() {
-  return(
+  const location = useLocation();
+
+  const isAdmin = location.pathname === '/ciudadania-italiana';
+
+  return (
     <>
-      <Header/>
+      {isAdmin ? <HeaderAdvisoryInItaly /> : <Header />}
+
       <RoutesMap />
-      <Footer/>
+
+      {isAdmin ? <FooterAdvisoryInItaly /> : <Footer />}
+
       <WhatsAppFloatButton />
     </>
   );

@@ -1,0 +1,85 @@
+@use '../abstracts' as *;
+
+.image-slider{
+    position: relative;
+    max-width: 480px;
+    margin: 0 auto;
+
+    &__track{
+        position: relative;
+        display: grid;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    }
+
+    &__link{
+        display: grid;
+        grid-area: 1 / 1;
+    }
+
+    &__slide{
+        grid-area: 1 / 1;
+        width: 100%;
+        height: auto;
+        opacity: 0;
+        transition: opacity .8s ease-in-out;
+
+        &.is-active{
+            opacity: 1;
+        }
+    }
+
+    &__arrow{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+        background-color: rgba(255,255,255,.85);
+        color: $dark;
+
+        &:hover,
+        &:focus-visible{
+            background-color: $primary-500;
+            color: #fff;
+        }
+
+        &--prev{ left: .75rem; }
+        &--next{ right: .75rem; }
+    }
+
+    &__dots{
+        display: flex;
+        justify-content: center;
+        gap: .5rem;
+        margin-top: 1rem;
+    }
+
+    &__dot{
+        width: .75rem;
+        height: .75rem;
+        padding: 0;
+        border: none;
+        border-radius: 1rem;
+        background-color: $gray-300;
+
+        &.is-active{
+            width: 1.75rem;
+            background-color: $primary-500;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .image-slider__slide{
+        transition: none;
+    }
+}
