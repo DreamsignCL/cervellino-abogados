@@ -6,12 +6,19 @@ import { useNavigate } from 'react-router-dom';
 import AccordionItem from '../assets/components/AccordionItem';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
+import { faStar } from '@fortawesome/free-solid-svg-icons';
 import ImageSlider from '../assets/components/ImageSlider';
 import SlideTasaConsular from '../assets/img/slider-ciudadania/ciudadania-tasa-consular.jpg';
 import SlideInscribeHijos from '../assets/img/slider-ciudadania/ciudadania-inscribe-hijos.jpg';
 import SlideHijosMenores from '../assets/img/slider-ciudadania/ciudadania-hijos-menores.jpg';
 import SlideUltimoPlazo from '../assets/img/slider-ciudadania/ciudadania-ultimo-plazo.jpg';
 import SlideContactanos from '../assets/img/slider-ciudadania/ciudadania-contactanos.jpg';
+
+import CiudadaniaItalianaTusHijos from '../assets/img/ciudadania-italiana-tus-hijos.png';
+import CiudadaniaItalianaIusSanguilis from '../assets/img/ciudadania-italiana-ius-sanguilis.png';
+import CompraInmuebleItalia from '../assets/img/compra-inmueble-italia.png';
+import CiudadaniaItalianaMatrimonio from '../assets/img/ciudadania-italiana-matrimonio.png';
+import BecasEstudiosItalia from '../assets/img/becas-estudios-italia.png';
 
 const sliderImages = [
     { src: SlideTasaConsular, alt: 'Ciudadanía italiana: se eliminó la tasa consular de 250 euros' },
@@ -35,7 +42,40 @@ function AdvisoryInItalyPage() {
                     <h1>ASESORÍA EN CIUDADANÍA ITALIANA</h1>
                     <h2 style={{ fontSize: '2rem' }}>ASESORÍA LEGAL EN ITALIA</h2>
                 </section>
+            </div>
+            <section className="kpi-section">
+                <div className="container">
+                    <h2 style={{ textAlign: 'center', color: '#fff', margin: '0 0 2rem' }}>¿Por qué escogernos?</h2>
 
+                    <div className="row">
+                        <div className="col-12 col-md-3">
+                            <div className="card card-kpi">
+                                <h5 className="card-title">21 años de Experiencia</h5>
+                                <p>Desde el año 2005, somos especialistas tanto en Chile e Italia</p>
+                            </div>
+                        </div>
+                        <div className="col-12 col-md-3">
+                            <div className="card card-kpi">
+                                <h5 className="card-title">Oficina en Las Condes</h5>
+                                <p>Contamos con Oficina Sector Oriente. Badajoz N°130 Oficina N°703, Piso 7</p>
+                            </div>
+                        </div>
+                        <div className="col-12 col-md-3">
+                            <div className="card card-kpi">
+                                <h5 className="card-title">Asociados en Italia</h5>
+                                <p>Contamos con Asociados en Italia para un servicio integral</p>
+                            </div>
+                        </div>
+                        <div className="col-12 col-md-3">
+                            <div className="card card-kpi">
+                                <h5 className="card-title">Clientes Satisfechos</h5>
+                                <p>Contestamos rapidamente y en forma eficiente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div className="container">
                 <section className="content">
                     <div className="row mb-4">
                         <div className="col-12 col-md-6">
@@ -73,7 +113,7 @@ function AdvisoryInItalyPage() {
                         <div className="col-12 col-md-6">
                             <img className="img-fluid" src={ ProblemaPrincipal } alt="Asesoría en ciudadanía italiana" />
 
-                            <button className="btn btn-outline-primary mb-3" type="button" onClick={handleVolver}>
+                            <button className="btn btn-outline-primary mt-3" type="button" onClick={handleVolver}>
                                 Volver
                             </button>
                         </div>
@@ -89,6 +129,18 @@ function AdvisoryInItalyPage() {
 
                             <p>
                                 📩 Escríbenos por WhatsApp y conversemos sobre tu caso.
+                            </p>
+
+                            <p>
+                                <a
+                                    className="btn btn-outline-success"
+                                    href="https://walink.co/ffzkdl"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                    <span>¡Hablemos!</span>
+                                </a>
                             </p>
                         </div>
                     </div>
@@ -236,14 +288,179 @@ function AdvisoryInItalyPage() {
                         </p>
                     </div>
 
-                    <div className="mb-5">
-                        <ImageSlider
-                            images={ sliderImages }
-                            interval={ 4000 }
-                            label="Recordatorios sobre ciudadanía italiana"
-                            link="https://www.instagram.com/cervellinoasociados_abogados"
-                            linkLabel="Visita nuestro Instagram"
-                        />
+                    <div className="text-center my-5">
+                        <h2>Han confiado en nosotros</h2>
+
+                        <div className="row">
+                            <div className="col-md-4">
+                                <div className="card h-100">
+                                    <div className="card-flag"></div>
+                                    <div className="card-body">
+                                        <p className="card-text">"Excelente gestion de parte de ustedes y obtuve mi Ciudadania Italiana con mi familia y estamos felices ! "</p>
+                                        <p className="stars">
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                        </p>
+                                        <h5 className="card-title">Gigliola Nieri</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-md-4">
+                                <div className="card h-100">
+                                    <div className="card-flag"></div>
+                                    <div className="card-body">
+                                        <p className="card-text">"Agradezco la asesoria realizada en Ciudadania Italiana para mi familia, la cual permitio que actualmente mi hija ademas estudie en Italia y acceda a beneficios por ser Italiana !"</p>
+                                        <p className="stars">
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                        </p>
+                                        <h5 className="card-title">Alejandro Muñoz</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-md-4">
+                                <div className="card h-100">
+                                    <div className="card-flag"></div>
+                                    <div className="card-body">
+                                        <p className="card-text">"Obtuve mi Ciudadania Italiana yo y mis hijos y actualmente resido, trabajo y se educan mis hijos en Europa ! Gracias !"</p>
+                                        <p className="stars">
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                            <FontAwesomeIcon icon={ faStar } aria-hidden="true" />
+                                        </p>
+                                        <h5 className="card-title">Silvio Borie</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="my-5">
+                        <h2 className="text-center">Contactanos si:</h2>
+
+                        <div className="row mb-5">
+                            <div className="col-12 col-md-4">
+                                <div className="card mb-3">
+                                    <div className="row g-0">
+                                        <div className="col-md-4">
+                                            <img src={ BecasEstudiosItalia } className="img-fluid rounded-start" alt="Becas y Estudios en Italia" />
+                                        </div>
+                                        <div className="col-md-8">
+                                            <div className="card-body">
+                                                <p className="card-text text-start">Quieres acceder a Becas y Estudios en Italia! Contactanos y te ayudaremoa a postular</p>
+                                                <p>
+                                                    <a href="https://walink.co/ffzkdl" target="_blank" rel="noopener noreferrer" className="btn btn-success rounded-pill">
+                                                        <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                                        <span>Consultar por WhatsApp</span>
+                                                    </a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-12 col-md-4">
+                                <div className="card mb-3">
+                                    <div className="row g-0">
+                                        <div className="col-md-4">
+                                            <img src={ CiudadaniaItalianaMatrimonio } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                        </div>
+                                        <div className="col-md-8">
+                                            <div className="card-body">
+                                                <p className="card-text text-start">Estas casado con Italiano y quieres acceder a la Ciudadanía Italiana! Te podemos ayudar, contactanos</p>
+                                                <p>
+                                                    <a href="https://walink.co/ffzkdl" target="_blank" rel="noopener noreferrer" className="btn btn-success rounded-pill">
+                                                        <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                                        <span>Consultar por WhatsApp</span>
+                                                    </a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-12 col-md-4">
+                                <div className="card mb-3">
+                                    <div className="row g-0">
+                                        <div className="col-md-4">
+                                            <img src={ CompraInmuebleItalia } className="img-fluid rounded-start" alt="Compra de Inmueble en Italia" />
+                                        </div>
+                                        <div className="col-md-8">
+                                            <div className="card-body">
+                                                <p className="card-text text-start">¿Quieres comprar una casa en Italia? Podemos ayudarte y asesorar.</p>
+                                                <p>
+                                                    <a href="https://walink.co/ffzkdl" target="_blank" rel="noopener noreferrer" className="btn btn-success rounded-pill">
+                                                        <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                                        <span>Consultar por WhatsApp</span>
+                                                    </a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="row mb-5">
+                            <div class="col-12 col-md-4 mx-auto">
+                                <div className="card mb-3">
+                                    <div className="row g-0">
+                                        <div className="col-md-4">
+                                            <img src={ CiudadaniaItalianaIusSanguilis } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                        </div>
+                                        <div className="col-md-8">
+                                            <div className="card-body">
+                                                <p className="card-text text-start">Quieres obtener tu Ciudadanía Italiana, encantado podemos asesorarte!</p>
+                                                <p>
+                                                    <a href="https://walink.co/ffzkdl" target="_blank" rel="noopener noreferrer" className="btn btn-success rounded-pill">
+                                                        <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                                        <span>Consultar por WhatsApp</span>
+                                                    </a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 mx-auto">
+                                <div className="card mb-3">
+                                    <div className="row g-0">
+                                        <div className="col-md-4">
+                                            <img src={ CiudadaniaItalianaTusHijos } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                        </div>
+                                        <div className="col-md-8">
+                                            <div className="card-body">
+                                                <p className="card-text text-start">Tienes la Ciudadanía Italiana y aun no la tramitas a tus hijos menores de edad ? Sabes que hay plazos en curso para ello!</p>
+                                                <p>
+                                                    <a href="https://walink.co/ffzkdl" target="_blank" rel="noopener noreferrer" className="btn btn-success rounded-pill">
+                                                        <FontAwesomeIcon icon={ faWhatsapp } aria-hidden="true" />
+                                                        <span>Consultar por WhatsApp</span>
+                                                    </a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="row mb-5">
+                            <ImageSlider
+                                images={ sliderImages }
+                                interval={ 4000 }
+                                label="Recordatorios sobre ciudadanía italiana"
+                                link="https://www.instagram.com/cervellinoasociados_abogados"
+                                linkLabel="Visita nuestro Instagram"
+                            />
+                        </div>
                     </div>
                 </section>
             </div>

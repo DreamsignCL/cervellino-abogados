@@ -50,6 +50,7 @@ function Footer(){
                                     </a>
                                 </li>
                             </ul>
+                            <div className="footer-flag"></div>
                         </div>
                     </div>
                 </div>

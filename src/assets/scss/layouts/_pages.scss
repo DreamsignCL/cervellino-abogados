@@ -131,6 +131,37 @@
                 }
             }
         }
+
+        &.kpi-section{
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 3rem 0;
+
+            .card-kpi{
+                color: #fff;
+                text-align: center;
+                background-color: transparent;
+                border: none;
+
+                .card-title{
+                    font-weight: bold;
+                    font-size: 2.5rem;
+                }
+            }
+        }
+
+        .card-flag {
+            background: #00914B;
+            background: linear-gradient(90deg, #00914B 25%, #ffffff 25%, #ffffff 75%, #ff0000 75%);
+            height: 20px;
+        }
+
+        .stars {
+            color: #FFD700; /* Color dorado para las estrellas */
+        }
     }
 }
 

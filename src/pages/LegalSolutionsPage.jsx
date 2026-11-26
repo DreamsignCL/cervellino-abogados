@@ -6,7 +6,7 @@ import AsesoriaUsa from '../assets/img/asesoria-usa.jpg';
 import CiudadaniaItaliana from '../assets/img/ciudadania-italiana.jpg';
 import Dubai from '../assets/img/dubai.jpg';
 import LegalAdviceEldery from '../assets/img/legal-advice-eldery.jpg';
-import AsesoriaItalia from '../assets/img/bandera-italiana.jpg';
+import BrasilPortugal from '../assets/img/brasil-portugal.jpg';
 import DatosPersonales from '../assets/img/datos-personales.jpg';
 import AsesoriaLaboral from '../assets/img/asesoria-laboral.jpg';
 import AsuntosLegalesChileItalia from '../assets/img/asuntos-legales-chile-italia.png';
@@ -74,10 +74,10 @@ function LegalSolutionsPage() {
         },
         {
             id: 8,
-            img: Dubai,
-            title: 'ASESORÍA EN DUBAI',
-            detail: 'Asesoramos a personas y familias en materias de inmigración e inversión en real estate, negocios y creación de filiales de negocios de Chile en Dubai.',
-            link: '/asesoria-en-dubai'
+            img: BrasilPortugal,
+            title: 'ASESORÍA LEGAL EN BRASIL Y PORTUGAL',
+            detail: 'Asesoramos a personas y familias en materias de visas, inmigración, negocios e inversión y creación de filiales de negocios en Brasil o Portugal',
+            link: '/asesoria-legal-en-brasil-y-portugal'
         },
         /*    
         {

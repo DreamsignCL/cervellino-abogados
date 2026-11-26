@@ -21,7 +21,8 @@ import CompliancePage from './pages/CompliancePage';
 import SpainConsultingPage from './pages/SpainConsultingPage';
 import UsaConsultingPage from './pages/UsaConsultingPage';
 import ItalianCitizenshipPage from './pages/ItalianCitizenshipPage';
-import DubaiConsultingPage from './pages/DubaiConsultingPage';
+import AdvisoryInBrasilPortugalPage from './pages/AdvisoryInBrasilPortugalPage';
+//import DubaiConsultingPage from './pages/DubaiConsultingPage';
 import LegalAdviceElderyPage from './pages/LegalAdviceElderyPage';
 import RedirectWhatsappPage from './pages/RedirectWhatsappPage';
 import CorporateAdvisoryPage from './pages/CorporateAdvisoryPage';
@@ -56,7 +57,8 @@ function RoutesMap() {
         <Route path="/asesoria-en-espana" element={<SpainConsultingPage />} />
         <Route path="/asesoria-en-estados-unidos" element={<UsaConsultingPage />} />
         <Route path="/reconocimiento-de-ciudadania-italiana" element={<ItalianCitizenshipPage />} />
-        <Route path="/asesoria-en-dubai" element={<DubaiConsultingPage />} />
+        <Route path="/asesoria-legal-en-brasil-y-portugal" element={<AdvisoryInBrasilPortugalPage />} />
+        {/*<Route path="/asesoria-en-dubai" element={<DubaiConsultingPage />} />*/}
         <Route path="/asesoria-legal-a-personas-mayores-y-familias" element={<LegalAdviceElderyPage />} />
         {/* <Route path="/asesoria-en-italia" element={<AdvisoryInItalyPage />} /> */}
         <Route path="/ciudadania-italiana" element={<AdvisoryInItalyPage />} />
