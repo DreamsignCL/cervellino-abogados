@@ -62,7 +62,7 @@ footer{
     }
 
     .footer-bottom{
-        padding: .7rem 0;
+        padding: .7rem 0 96px; // espacio para que el botón flotante de WhatsApp no tape el contenido en móvil
         font-size: .875rem;
         text-align: center;
     }
@@ -80,6 +80,10 @@ footer{
                     margin: 0;
                 }
             }
+        }
+
+        .footer-bottom{
+            padding: .7rem 0;
         }
     }
 }

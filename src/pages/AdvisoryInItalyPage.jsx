@@ -2,7 +2,6 @@
 import BanderaItaliana from '../assets/img/bandera-italiana.jpg';
 import HablemosDeTuCaso from '../assets/img/hablemos-de-tu-caso.jpg';
 import ProblemaPrincipal from '../assets/img/problema-principal.jpg';
-import { useNavigate } from 'react-router-dom';
 import AccordionItem from '../assets/components/AccordionItem';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
@@ -29,17 +28,18 @@ const sliderImages = [
 ];
 
 function AdvisoryInItalyPage() {
-    const navigate = useNavigate();
-
-    const handleVolver = () => {
-        navigate(-1);
-    };
-
     return (
         <main role="main" className="single-page">
             <div className="container">
                 <section className="header">
-                    <h1>ASESORÍA EN CIUDADANÍA ITALIANA</h1>
+                    <nav aria-label="Ruta de navegación">
+                        <ol className="breadcrumb justify-content-center">
+                            <li className="breadcrumb-item"><a href="/">Inicio</a></li>
+                            <li className="breadcrumb-item"><a href="/areas-de-practica">Áreas de práctica</a></li>
+                            <li className="breadcrumb-item active" aria-current="page">Ciudadanía italiana</li>
+                        </ol>
+                    </nav>
+                    <h1>Ciudadanía italiana por descendencia: abogados en Santiago</h1>
                     <h2 style={{ fontSize: '2rem' }}>ASESORÍA LEGAL EN ITALIA</h2>
                 </section>
             </div>
@@ -84,11 +84,11 @@ function AdvisoryInItalyPage() {
                             </p>
 
                             <p>
-                                Asesoramos a personas y familias en materias de herencias, protección patrimonial, testamentos, compraventa de inmuebles, becas y estudios para estudiantes o profesionales, visas y materias relacionadas con inmigración, derecho de familia, trámites legales en general (mandatos, pensiones, etc.) y litigios de diversa índole, por medio de nuestra red multidisciplinaria de asociados en Italia.
+                                Asesoramos a personas y familias en materias de herencias, protección patrimonial, testamentos, <a href="/asesoria-legal-en-derecho-inmobiliario-y-urbanistico">compraventa de inmuebles</a>, becas y estudios para estudiantes o profesionales, visas y materias relacionadas con inmigración, derecho de familia, trámites legales en general (mandatos, pensiones, etc.) y litigios de diversa índole, por medio de nuestra <a href="/asuntos-legales-entre-chile-italia">red multidisciplinaria de asociados en Italia</a>.
                             </p>
 
                             <p>
-                                Asesoramos a empresas en temas legales y comerciales, negociaciones, contratos, materias fiscales y contables, controversias y litigios en general en Italia, por medio de nuestros asociados.
+                                Asesoramos a empresas en temas legales y comerciales, <a href="/comercio-internacional-internacionalizacion-contratos-internacionales-y-busqueda-de-inversiones">negociaciones, contratos</a>, materias fiscales y contables, controversias y litigios en general en Italia, por medio de nuestros asociados.
                             </p>
 
                             <p>
@@ -110,25 +110,31 @@ function AdvisoryInItalyPage() {
                     </div>
 
                     <div className="row mb-4">
-                        <div className="col-12 col-md-6">
-                            <img className="img-fluid" src={ ProblemaPrincipal } alt="Asesoría en ciudadanía italiana" />
-
-                            <button className="btn btn-outline-primary mt-3" type="button" onClick={handleVolver}>
-                                Volver
-                            </button>
+                        <div className="col-12 col-md-6 mb-3 mb-md-0">
+                            <img className="img-fluid" src={ ProblemaPrincipal } alt="Ciudadanía italiana: el principal problema es la falta de información, los trámites complejos y los errores en la documentación" />
                         </div>
 
-                        <div className="col-12 col-md-6 text-center text-md-start">
+                        <div className="col-12 col-md-6 text-start">
                             <h2>¿Tienes raíces italianas, pero no sabes por dónde empezar?</h2>
 
                             <p>
                                 La falta de información, los documentos difíciles de encontrar y los errores pueden complicar tu camino hacia la ciudadanía italiana.
                                 En Cervellino Asociados te ayudamos a investigar tus antecedentes, evaluar tu caso y avanzar con asesoría jurídica entre Chile e Italia.
-                                ⏳ No sigas postergando tus planes. Tu futuro puede comenzar con una buena orientación.
+                                Tu futuro puede comenzar con una buena orientación.
                             </p>
 
                             <p>
-                                📩 Escríbenos por WhatsApp y conversemos sobre tu caso.
+                                Así trabajamos contigo:
+                            </p>
+
+                            <ul>
+                                <li>Analizamos tu caso.</li>
+                                <li>Buscamos y recopilamos tus antecedentes.</li>
+                                <li>Te acompañamos en el proceso legal.</li>
+                            </ul>
+
+                            <p>
+                                Escríbenos por WhatsApp y conversemos sobre tu caso.
                             </p>
 
                             <p>
@@ -270,7 +276,7 @@ function AdvisoryInItalyPage() {
 
                         <img
                             src={ HablemosDeTuCaso }
-                            alt="Hablemos de tu caso"
+                            alt="Abogado de Cervellino & Asociados en su oficina: las decisiones importantes merecen respaldo jurídico. Hablemos de tu caso"
                             className="my-3"
                             style={{ width: '100%', maxWidth: '600px', height: 'auto' }}
                         />
@@ -371,7 +377,7 @@ function AdvisoryInItalyPage() {
                                 <div className="card mb-3">
                                     <div className="row g-0">
                                         <div className="col-md-4">
-                                            <img src={ CiudadaniaItalianaMatrimonio } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                            <img src={ CiudadaniaItalianaMatrimonio } className="img-fluid rounded-start" alt="Ciudadanía italiana por matrimonio" />
                                         </div>
                                         <div className="col-md-8">
                                             <div className="card-body">
@@ -414,7 +420,7 @@ function AdvisoryInItalyPage() {
                                 <div className="card mb-3">
                                     <div className="row g-0">
                                         <div className="col-md-4">
-                                            <img src={ CiudadaniaItalianaIusSanguilis } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                            <img src={ CiudadaniaItalianaIusSanguilis } className="img-fluid rounded-start" alt="Ciudadanía italiana iure sanguinis, por descendencia" />
                                         </div>
                                         <div className="col-md-8">
                                             <div className="card-body">
@@ -434,7 +440,7 @@ function AdvisoryInItalyPage() {
                                 <div className="card mb-3">
                                     <div className="row g-0">
                                         <div className="col-md-4">
-                                            <img src={ CiudadaniaItalianaTusHijos } className="img-fluid rounded-start" alt="Ciudadanía Italiana para tus hijos" />
+                                            <img src={ CiudadaniaItalianaTusHijos } className="img-fluid rounded-start" alt="Ciudadanía italiana para tus hijos menores de edad" />
                                         </div>
                                         <div className="col-md-8">
                                             <div className="card-body">
@@ -462,6 +468,10 @@ function AdvisoryInItalyPage() {
                             />
                         </div>
                     </div>
+
+                    <p className="small text-muted text-start border-top pt-3">
+                        Cada caso depende de su documentación y de la normativa vigente. La información de esta página es orientativa y no constituye garantía de resultado.
+                    </p>
                 </section>
             </div>
         </main>

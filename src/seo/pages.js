@@ -276,41 +276,62 @@ const pages = {
   },
 
   '/ciudadania-italiana': { 
-    title: 'Ciudadanía Italiana & Asesoría legal en Italia | Cervellino & Asociados Abogados', 
-    description: 'Estudio jurídico especializado en asesoría legal entre Chile e Italia. Expertos en ciudadanía e inmigración, compraventa de inmuebles, herencias, divorcios, litigios y asesoría corporativa a través de nuestra red de abogados en Italia.', 
+    title: 'Ciudadanía Italiana desde Chile | Abogados Santiago', 
+    description: 'Abogados especialistas en ciudadanía italiana por descendencia y reconocimiento judicial. Analizamos tu caso y te acompañamos entre Chile e Italia. Evalúa tu caso por WhatsApp.', 
     keywords: 'Abogado en Chile e Italia para trámites legales, Asesoría Trámites Legales en Italia, Ciudadania Italiana', 
     path: '/ciudadania-italiana', 
     schemaType: 'Service',
+    breadcrumb: [
+      { name: 'Inicio', path: '/' },
+      { name: 'Áreas de práctica', path: '/areas-de-practica' },
+      { name: 'Ciudadanía italiana', path: '/ciudadania-italiana' },
+    ],
     faqs: [
-    {
-      question: '¿Debes realizar trámites legales desde Chile en Italia?',
-      answer: 'Contamos con equipo en Chile e Italia para ayudarte y asesorarte en la gestión de trámites y asuntos legales que requieran actuaciones en Italia.'
-    },
-    {
-      question: '¿Tienes deseos de comprar un inmueble en Italia?',
-      answer: 'Encantados te podemos ayudar a buscarlo y asesorarte legalmente durante el proceso de compra, revisando los antecedentes y coordinando las gestiones necesarias.'
-    },
-    {
-      question: '¿Necesitas resolver una herencia en Italia desde Chile?',
-      answer: 'Podemos ayudarte y asesorarte desde Chile. Contamos con una red de abogados asociados expertos en Italia para coordinar las gestiones necesarias en materia de herencias y sucesiones.'
-    },
-    {
-      question: '¿Necesitas orientación para estudiar y obtener becas en Italia?',
-      answer: 'Podemos ayudarte a conocer las alternativas disponibles y orientarte en los aspectos legales y administrativos relacionados con tu proyecto de estudios en Italia.'
-    },
-    {
-      question: '¿Tienes problemas de cobranza con una empresa italiana?',
-      answer: 'Te podemos ayudar a abordar y coordinar la solución de problemas de cobranza o incumplimientos con empresas italianas, sin necesidad de que te desplaces desde tu empresa en Chile.'
-    },
-    {
-      question: '¿Deseas crear una filial de tu empresa o desarrollar un negocio en Italia?',
-      answer: 'Encantados te podemos ayudar a evaluar las alternativas para ingresar al mercado italiano y coordinar la asesoría legal necesaria para desarrollar tu empresa o negocio en Italia.'
-    },
-    {
-      question: '¿Necesitas un mandato urgente en Chile para trámites legales en Italia?',
-      answer: 'Podemos orientarte en la preparación y otorgamiento del mandato que necesites para determinadas gestiones legales en Italia y coordinar su tramitación a la brevedad.'
-    }
-  ]
+      { 
+        question: '¿Necesitas ayuda y asesoría para tramitar tu ciudadanía italiana?', 
+        answer: 'Contamos con años de experiencia para ayudarte a realizar tu solicitud de ciudadanía italiana, ya sea por la vía administrativa consular o por la vía judicial en Italia.' 
+      },
+      { 
+        question: '¿Eres hijo o nieto de un italiano y tienes interés en obtener tu ciudadanía italiana?', 
+        answer: 'Podemos ayudarte y asesorarte en la recopilación de los antecedentes que necesitas en Chile e Italia para presentar tu solicitud de ciudadanía italiana.' 
+      },
+      { 
+        question: '¿Estás casado/a con un ciudadano/a italiano/a y deseas solicitar la ciudadanía italiana?', 
+        answer: 'Podemos asesorarte, evaluar tu caso y orientarte durante la tramitación de tu solicitud de ciudadanía italiana.' 
+      },
+      { 
+        question: '¿Debes realizar trámites legales en Italia desde Chile?', 
+        answer: 'Contamos con un equipo legal en Chile e Italia para ayudarte y brindarte asesoría.' 
+      },
+      { 
+        question: '¿Necesitas orientación para estudiar y obtener becas en Italia?', 
+        answer: 'Podemos ayudarte a cumplir tu sueño de obtener una beca de estudios y residir en Italia.' 
+      },
+      { 
+        question: '¿Deseas crear una filial de tu empresa en Chile o establecer un negocio en Italia?', 
+        answer: 'Estaremos encantados de asesorarte legalmente en ambos países.' 
+      },
+      { 
+        question: '¿Necesitas un mandato urgente en Chile para realizar trámites legales en Italia?', 
+        answer: 'Podemos coordinarlo legalmente y ayudarte a resolverlo a la brevedad.' 
+      },
+      { 
+        question: '¿Puedo realizar trámites legales en Italia estando en Chile?', 
+        answer: 'Sí. En muchos casos es posible gestionar trámites y asuntos legales en Italia sin que tengas que viajar. En Cervellino Asociados Abogados contamos con coordinación y apoyo profesional en Chile e Italia, lo que nos permite orientar a nuestros clientes y gestionar asuntos legales que requieren actuaciones en Italia. Analizamos cada caso, determinamos qué documentación se necesita y coordinamos las actuaciones correspondientes con nuestra red de profesionales asociados en Italia. ¿Necesitas realizar un trámite legal en Italia desde Chile? Contáctanos para analizar tu caso.' 
+      },
+      { 
+        question: '¿Puedo comprar un inmueble en Italia viviendo en Chile?', 
+        answer: 'Sí. Es posible recibir asesoría legal desde Chile durante el proceso de compra de un inmueble en Italia. En Cervellino Asociados podemos asesorarte en las distintas etapas de una operación inmobiliaria en Italia, desde la revisión inicial de antecedentes y documentación hasta la coordinación con profesionales locales que intervengan en la operación. Nuestro objetivo es que el comprador chileno pueda tomar decisiones informadas y reducir los riesgos jurídicos asociados a una adquisición inmobiliaria en Italia. ¿Estás buscando comprar una propiedad en Italia? Podemos acompañarte durante el proceso.' 
+      },
+      { 
+        question: '¿Puedo resolver una herencia en Italia desde Chile?', 
+        answer: 'Sí. Una herencia ubicada en Italia puede requerir actuaciones y asesoría jurídica en dicho país, y podemos coordinar el proceso desde Chile. En Cervellino Asociados asesoramos a clientes que necesitan gestionar herencias, sucesiones y asuntos patrimoniales en Italia, coordinando con nuestra red de abogados asociados especializados en dicho país. Analizamos los antecedentes familiares y patrimoniales, identificamos las actuaciones necesarias y coordinamos con los profesionales que correspondan en Italia. Si has recibido una herencia en Italia y vives en Chile, podemos orientarte sobre cómo comenzar el proceso.' 
+      },
+      { 
+        question: '¿Pueden ayudar a una empresa chilena con una cobranza en Italia?', 
+        answer: 'Sí. Podemos coordinar la asesoría necesaria para abordar una situación de cobranza o incumplimiento contractual relacionada con una empresa o persona en Italia. En Cervellino Asociados podemos analizar los antecedentes contractuales y comerciales desde Chile y coordinar, cuando corresponda, la intervención de abogados asociados en Italia. Esto permite a una empresa chilena contar con asesoría y coordinación jurídica internacional sin necesidad de trasladar inicialmente a sus ejecutivos a Italia. ¿Una empresa italiana mantiene una deuda con tu empresa en Chile? Analicemos el caso.' 
+      },
+    ]
   
   },
 

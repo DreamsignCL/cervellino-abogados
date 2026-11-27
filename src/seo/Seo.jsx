@@ -63,6 +63,16 @@ function Seo({ page }) {
           acceptedAnswer: { '@type': 'Answer', text: answer },
         })),
       }] : []),
+      ...(page.breadcrumb ? [{
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: page.breadcrumb.map(({ name, path }, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name,
+          item: `${SITE_URL}${path}`,
+        })),
+      }] : []),
     ],
   };
 
