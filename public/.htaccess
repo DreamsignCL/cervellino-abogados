@@ -1,0 +1,23 @@
+# Cervellino & Asociados Abogados — enrutamiento con páginas pre-renderizadas
+# Generado junto al pre-renderizado (scripts/prerender.mjs). Ver notas antes de publicar.
+
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 1) URL con barra final → sin barra (las URL canónicas no llevan barra)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # 2) /ruta → ruta.html (página pre-renderizada), sin cambiar la URL visible
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^([^/.]+)$ $1.html [L]
+
+  # 3) Cualquier otra ruta → app React sin contenido (rutas desconocidas)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . app.html [L]
+</IfModule>

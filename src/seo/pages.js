@@ -207,6 +207,14 @@ const pages = {
     schemaType: 'Service' 
   },
 
+  '/asesoria-legal-en-brasil-y-portugal': { 
+    title: 'Asesoría legal en Brasil y Portugal | Cervellino & Asociados Abogados', 
+    description: 'Asesoría legal en visas, inmigración, negocios, inversiones, real estate y creación de filiales entre Chile, Brasil y Portugal, con asociados locales.', 
+    keywords: 'abogado Chile Brasil, abogado Chile Portugal, visa Portugal, inversión en Portugal, filial en Brasil', 
+    path: '/asesoria-legal-en-brasil-y-portugal', 
+    schemaType: 'Service' 
+  },
+
   '/asesoria-en-estados-unidos': { 
     title: 'Asesoría legal para inversión y negocios en Estados Unidos | Cervellino & Asociados Abogados', 
     description: 'Asesoría legal, fiscal e inmobiliaria para inversión, migración, franquicias y expansión de negocios en Estados Unidos.', 

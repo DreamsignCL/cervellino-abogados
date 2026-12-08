@@ -3,7 +3,8 @@ import { Helmet } from 'react-helmet';
 
 const SITE_URL = 'https://cervellinoabogados.com';
 const SITE_NAME = 'Cervellino & Asociados Abogados';
-const DEFAULT_IMAGE = `${SITE_URL}/favicon-512x512.png`;
+const DEFAULT_IMAGE = `${SITE_URL}/og-cervellino-asociados.jpg`; // 1200x630, vistas previas en redes
+const LOGO = `${SITE_URL}/logo-cervellino-asociados.png`; // logo oficial para buscadores e IA
 
 function Seo({ page }) {
   const url = `${SITE_URL}${page.path === '/' ? '/' : page.path}`;
@@ -20,8 +21,9 @@ function Seo({ page }) {
         '@type': 'LegalService',
         '@id': `${SITE_URL}/#legalservice`,
         name: SITE_NAME,
+        alternateName: ['Cervellino Abogados', 'Cervellino & Asociados'],
         url: `${SITE_URL}/`,
-        logo: DEFAULT_IMAGE,
+        logo: LOGO,
         image: DEFAULT_IMAGE,
         telephone: '+56999995314',
         email: 'gcervellino@cervellinoabogados.com',
@@ -34,7 +36,13 @@ function Seo({ page }) {
         },
         areaServed: [{ '@type': 'Country', name: 'Chile' }],
         availableLanguage: ['es'],
-        sameAs: ['https://www.linkedin.com/in/giorgiocervellino/'],
+        founder: {
+          '@type': 'Person',
+          name: 'Giorgio Cervellino del Fierro',
+          jobTitle: 'CEO / Legal Counsel',
+          sameAs: ['https://www.linkedin.com/in/giorgiocervellino/'],
+        },
+        sameAs: ['https://www.instagram.com/cervellinoasociados_abogados'],
       },
       {
         '@type': page.schemaType || 'WebPage',
@@ -88,6 +96,9 @@ function Seo({ page }) {
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={page.image || DEFAULT_IMAGE} />
+      {!page.image && <meta property="og:image:width" content="1200" />}
+      {!page.image && <meta property="og:image:height" content="630" />}
+      <meta property="og:image:alt" content={SITE_NAME} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content="website" />
       <meta property="og:locale" content="es_CL" />
